@@ -1,8 +1,8 @@
 {
-  "asset_url": "https://github.com/qazybekb/openmind/releases/download/data-2026-12-19-04b9f840ec3e5dbf/catalog-2026-12-19.tar.gz",
-  "catalog_as_of": "2026-12-19",
-  "course_count": 11062,
-  "data_sha256": "17af59890c34b583b9d9496542841449d155eb36a098b091c2c8ed2072639bc0",
+  "asset_url": "https://github.com/qazybekb/openmind/releases/download/data-2026-12-20-49c998bd1eac6834/catalog-2026-12-20.tar.gz",
+  "catalog_as_of": "2026-12-20",
+  "course_count": 11063,
+  "data_sha256": "acc0c909539b74270b3cb5c189ef998e86bd3c444fe60e809215dc63f6c909ee",
   "offering_count": 2690,
   "offerings_as_of": "2026-09-05",
   "offerings_note": "offerings not refreshed: classes.berkeley.edu returned HTTP 403; previous snapshot kept",
